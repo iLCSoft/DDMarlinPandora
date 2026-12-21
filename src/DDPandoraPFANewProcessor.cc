@@ -130,9 +130,7 @@ dd4hep::rec::LayeredCalorimeterData* getExtension(unsigned int includeFlag, unsi
 std::vector<double> getTrackingRegionExtent() {
 
   /// Rmin, Rmax, Zmax
-  std::vector<double> extent;
-
-  extent.reserve(3);
+  std::vector<double> extent(3, 0.0);
 
   dd4hep::Detector& mainDetector = dd4hep::Detector::getInstance();
 
